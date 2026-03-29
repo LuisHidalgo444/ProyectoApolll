@@ -1,0 +1,97 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a2e;
+}
+
+header img.banner {
+    width: 100%;
+    max-height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.header-nav {
+    background-color: #e63946;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.header-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 7px 13px;
+    border-radius: 4px;
+    font-size: 0.88em;
+    font-weight: bold;
+    background-color: rgba(255,255,255,0.15);
+}
+
+.header-nav a:hover { background-color: rgba(255,255,255,0.35); }
+
+main { padding: 30px; max-width: 1000px; margin: auto; }
+
+h2 {
+    color: #1a1a2e;
+    margin-bottom: 20px;
+    border-left: 5px solid #e63946;
+    padding-left: 10px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+.bienvenida { text-align: center; padding: 40px 25px; }
+.bienvenida p { font-size: 1.1em; margin: 10px 0; color: #555; }
+
+.semaforo { display: flex; justify-content: center; gap: 15px; margin: 20px 0; }
+.semaforo span {
+    width: 45px; height: 45px; border-radius: 50%;
+    display: inline-block; box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.rojo     { background-color: #e63946; }
+.amarillo { background-color: #f0c040; }
+.verde    { background-color: #2a9d8f; }
+
+form label { display: block; margin-top: 14px; font-weight: bold; color: #444; font-size: 0.95em; }
+form input, form select, form textarea {
+    width: 100%; padding: 9px 12px; margin-top: 5px;
+    border: 1px solid #ccc; border-radius: 6px; font-size: 0.95em; background: #fafafa;
+}
+form input:focus, form select:focus { border-color: #e63946; outline: none; background: white; }
+
+form button[type="submit"] {
+    margin-top: 22px; padding: 10px 28px;
+    background-color: #e63946; color: white; border: none;
+    border-radius: 6px; font-size: 1em; cursor: pointer; font-weight: bold;
+}
+form button[type="submit"]:hover { background-color: #c1121f; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.95em; }
+th { background-color: #1a1a2e; color: white; padding: 11px 10px; text-align: left; }
+td { padding: 10px; border-bottom: 1px solid #e0e0e0; }
+tr:hover td { background-color: #f9f9f9; }
+
+.btn-accion { padding: 5px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 0.85em; font-weight: bold; margin-right: 4px; }
+.btn-editar   { background-color: #f0c040; color: #333; }
+.btn-eliminar { background-color: #e63946; color: white; }
+
+.login-box { max-width: 420px; margin: 40px auto; }
+
+footer {
+    background-color: #1a1a2e; color: #aaa;
+    text-align: center; padding: 14px; margin-top: 50px; font-size: 0.88em;
+}

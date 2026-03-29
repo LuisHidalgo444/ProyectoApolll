@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<properties xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="nbm-12.xsd">
+    <properties>
+        <property name="org.netbeans.modules.maven.j2ee.server">Tomcat</property>
+    </properties>
+</properties>
